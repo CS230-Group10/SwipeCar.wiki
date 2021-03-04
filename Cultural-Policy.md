@@ -1,4 +1,4 @@
-### A. Core Values
+## A. Core Values
 **Our mission as SwipeCar is to build a relationship between our users so we learn what are the best ways we can help you. You can think of us as a consultant, but for your car. If you have any concerns regarding to your car, we can guide you to everything you might need through our application.**
 
 #### Team Building

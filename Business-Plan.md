@@ -3,25 +3,17 @@
 
 ## `B. Long-Term Vision Statement`
 
-> what are the goals?
-
 ### Goals
 
-- *Build a manufacturer-independent platform for any smart car user.
+- Give drivers more power over their vehicles as technological complexity increases. (simplification angle?)
 
-- ***Give drivers more power over their vehicles as technological complexity increases. (simplification angle?)
+- Utilize user data to improve on the smart car experience.
 
-- **Utilize user data to improve on the smart car experience.
-
-- ***Encourage and support transition to energy efficient and climate friendly vehicles.
-
-> where did your idea come from ( a class, a job, a need)?
+- Encourage and support transition to energy efficient and climate friendly vehicles.
 
 ### Origin of SwipeCar
 
-Co-founder Tey Jon Sornet had experience working with a smart car interface for one of his college classes(programming jobs?). Noticing the potential of such a tool as cars become more technologically advanced, he began talking with three of his most trusted friends from college (co-workers?) about turning this idea into a reality. Now the fully formed SwipeCar team of TJ Sornet, Kalvin Li, Kaho Moon, and Ryan Tavares dedicate themselves to keeping the driver in control of the increasingly many complexities of their car.
-
-> what is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
+With the increasingly advanced technology in modern "smart" cars, four students at California State University - East Bay sought to make the capabilities of this technology as accessible as possible for the average person. This meant the creation of a forward-thinking, manufacturer-independent central hub that gives the user a clear view of what's going on inside their vehicle's brain. Now the SwipeCar team of TJ Sornet, Kalvin Li, Kaho Moon, and Ryan Tavares dedicate themselves to keeping the driver in control of the increasingly many complexities of their car.
 
 ### Purpose
 

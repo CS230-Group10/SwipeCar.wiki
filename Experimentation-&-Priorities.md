@@ -1,4 +1,7 @@
-### A. Experimentation
+## A. Experimentation
+
+***
+
 
 ### Objective: Gain 1000 users within the first 3 months
 * Key Result: 400 users from Facebook and Instagram marketing
@@ -25,4 +28,4 @@
 * Key Result: Participate and sponsor 3 Earthday cleanup events
 * Key Result: Build interface to generate tree-planting credits each time a feature of an app is used
 
-### B. Priorities
+## B. Priorities

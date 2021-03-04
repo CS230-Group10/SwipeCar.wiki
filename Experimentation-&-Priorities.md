@@ -7,7 +7,7 @@
 
 ### Objective: Increase user base
 * Key Result: Generate 50k views on Youtube ads
-* Key Result: Gain 5000 new Instagram followers
+* Key Result: Gain 10000 new Instagram followers
 * Key Result: Increase web traffic by 30%
 
 ### Objective: Partner with vehicle manufacturers supported by Smartcar API

@@ -5,6 +5,8 @@
 
 ### Goals
 
+(make into paragraph?)
+
 - Give drivers more power over their vehicles as technological complexity increases. (simplification angle?)
 
 - Utilize user data to improve on the smart car experience.
@@ -13,18 +15,20 @@
 
 ### Origin of SwipeCar
 
-With the increasingly advanced technology in modern "smart" cars, four students at California State University - East Bay sought to make the capabilities of this technology as accessible as possible for the average person. This meant the creation of a forward-thinking, manufacturer-independent central hub that gives the user a clear view of what's going on inside their vehicle's brain. Now the SwipeCar team of TJ Sornet, Kalvin Li, Kaho Moon, and Ryan Tavares dedicate themselves to keeping the driver in control of the increasingly many complexities of their car.
+With the increasingly advanced technology in modern "smart" cars, four students at California State University - East Bay sought to make the capabilities of this technology as accessible as possible for the average person. They wanted to create a forward-thinking app that gives the user a clear view of what's going on inside their vehicle's brain. Now the SwipeCar team of TJ Sornet, Kalvin Li, Kaho Moon, and Ryan Tavares dedicate themselves to keeping the driver in control of the increasingly many complexities of their car.
 
 ### Purpose
 
-To provide a central hub for smart car users to make the most out of the technology in their vehicle. We provide services, suggestions, and tips that help keep the full capabilities of the smart car in view and in the user's control. (hmm...?)
+To provide a central hub for smart car users to make the most out of the technology in their vehicle. We provide services, suggestions, and tips that help keep the full capabilities of the smart car in view and in the user's control.
 
 ### Values
+
+(expand on these)
 
 - User empowerment
 - User consent and responsible data usage
 - Climate consciousness
-- hmmm...?
+- Partnerships (expand)
 
 ### Mission
 

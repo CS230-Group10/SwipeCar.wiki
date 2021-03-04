@@ -1,12 +1,46 @@
-### A. Company Name
-SwipeCar
+### `A. Company Name`
+# SwipeCar
 
-### B. Long-Term Vision Statement
+### `B. Long-Term Vision Statement`
 
-### C. External Opportunities that exits
+### `C. External Opportunities that exits`
 
-### D. Teams
+### `D. Teams`
 
-### E. Strategy
+#### Kalvin Li
 
-### F. Slogan
+[Add Picture]
+
+[Add Biography]
+
+--- 
+#### Kaho Moon
+
+[Add Picture]
+
+[Add Biography]
+
+---
+#### Tey Jon Sornet
+
+[Add Picture]
+
+[Add Biography]
+
+---
+#### Ryan Tavares
+
+[Add Picture]
+
+[Add Biography]
+
+---
+### `E. Strategy`
+
+- Key Milestone/Checkpoints described by OKRs (figure out what our OKRs will be)
+
+- How to measure success metrics on our OKRs
+
+- How to differentiate from other companies in the field?
+
+### `F. Slogan`

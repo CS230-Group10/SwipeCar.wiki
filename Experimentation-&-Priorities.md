@@ -11,7 +11,7 @@
 * Key Result: Increase web traffic by 30%
 
 ### Objective: Partner with vehicle manufacturers supported by Smartcar API
-* Key Result: Initiate dialog and submit proposals to Tesla, Ford, GMC and Volkswagen to parter with our app
+* Key Result: Initiate dialog and submit proposals to Tesla, Ford, GMC and Volkswagen to partner with our app
 * Key Result: Reach out to 100 auto repair shops specializing in Tesla, Ford, GMC and Volkswagen to integrate with our app (appointment services)
 * Key Result: Build interface to allow users to make car maintenance appointments in the app
 

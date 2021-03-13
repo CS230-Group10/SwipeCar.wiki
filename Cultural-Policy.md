@@ -25,6 +25,6 @@ Positive energy in the office is what we need. Happy people are more efficient a
 ***
 
 #### Give an understanding of the desired company culture by answering: What do you love? What do you fear?
-We believe in a respectable community and we make sure to take care of our own. Without people to support an idea, nothing will happen. That is why as SmartCar, we strive to lead by example. We want to build a community that can help each other grow together. 
+We believe in a respectable community that will allow people to feel their best and perform with high productivity. Without people to support an idea, nothing will happen. That is why as SmartCar, we strive to lead by example. We want to build a community that can help each other grow together. 
 
 ### C. Summary

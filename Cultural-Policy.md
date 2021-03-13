@@ -24,6 +24,6 @@ Positive energy in the office is what we need. Happy people are more efficient a
 
 ***
 
-####
+#### Give an understanding of the desired company culture by answering: What do you love? What do you fear?
 
 ### C. Summary

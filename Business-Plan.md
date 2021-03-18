@@ -70,7 +70,7 @@ In addition to app development, Kaho also holds an interest in emerging consumer
 ---
 #### Ryan Tavares
 
-[Add Picture]
+![Ryan Tavares](https://avatars.githubusercontent.com/u/60875156?s=281&u=1f618a957fe63b239b4ee5a4eb83ed84aac2959a&v=4)
 
 [Add Biography]
 

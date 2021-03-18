@@ -52,9 +52,9 @@ Tey Jon is a Software Engineer who has helped enterprise clients build out consu
 ---
 #### Kalvin Li
 
-[Add Picture]
+![Kalvin Li](https://avatars.githubusercontent.com/u/64447762?s=460&u=00a56f5568c61ddbb656d353d2904f2c1f93b6de&v=4)
 
-[Add Biography]
+As a Software Engineer graduated from California State University of East Bay. In his early career, he worked in several projects to grow his knowledge and used that experience for the cofounding of SwipeCar. In his college years, Kalvin worked a lot with people and customer services. This would contribute to his professionalism as he leads the department relating to consumer experience. 
 
 ---
 #### Kaho Moon

@@ -39,7 +39,7 @@ Enable modern car owners to keep up to date and in control of the continuously a
 - In what ways can we ethically use the registered vehicle's data to increase our value as a service?
 - How can we promote climate health and energy efficiency without turning away users that cars which run on fossil fuels?
 
-## `C. External Opportunities that exits`
+## `C. External Opportunities`
 
 ### Venture capital funding
 

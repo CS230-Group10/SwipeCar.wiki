@@ -41,6 +41,39 @@ Enable modern car owners to keep up to date and in control of the continuously a
 
 ## `C. External Opportunities that exits`
 
+### Venture capital funding
+
+- Fontinalis
+
+"Fontinalis invests in startups that enable efficient movement, of all forms."
+
+- Samsung Automotive Innovation Fund
+
+"The Samsung Automotive Innovation Fund will focus on connected car and autonomous technologies, including smart sensors, machine vision, artificial intelligence, high-performance computing, connectivity solutions, automotive-grade safety solutions, security, and privacy."
+
+### Partner with vehicle maintenance shops
+
+We will create relationships with maintenance shops like PepBoys and AutoZone by partnering with them to direct our users to their services in exchange for their cooperation with our app. We will also seek to partner with local shops that hold up to our quality standards. These partnerships will strengthen our reputation and connectivity with the various car manufacturers that our users buy from.
+
+### Promotional Deals with Fuel/Charger Companies
+
+- Charging companies:
+- - ChargePoint
+- - ABB
+- - EVgo
+
+- Fuel companies entering the charging industry:
+- - BP
+- - Shell
+
+As electric vehicles continue to assert their presence on the road, we can support the transition from fossil fuels to electric charging by providing traditional fuel companies a platform to push their charging solutions.
+
+- Car manufacturers interested in growing the charging industry:
+- - Hyundai
+- - Tesla
+
+Further supporting the transition to electric vehicles by teaming up with manufacturers that traditionally produce fossil fuel powered vehicles.
+
 ## `D. Teams`
 
 #### Tey Jon Sornet
@@ -52,7 +85,7 @@ Tey Jon is a Software Engineer who has helped enterprise clients build out consu
 ---
 #### Kalvin Li
 
-![Kalvin Li](https://avatars.githubusercontent.com/u/64447762?s=460&u=00a56f5568c61ddbb656d353d2904f2c1f93b6de&v=4)
+![Kalvin Li](https://avatars.githubusercontent.com/u/64447762?s=281&u=00a56f5568c61ddbb656d353d2904f2c1f93b6de&v=4)
 
 As a Software Engineer graduated from California State University of East Bay. In his early career, he worked in several projects to grow his knowledge and used that experience for the cofounding of SwipeCar. In his college years, Kalvin worked a lot with people and customer services. This would contribute to his professionalism as he leads the department relating to consumer experience. 
 
@@ -61,7 +94,7 @@ As a Software Engineer graduated from California State University of East Bay. I
 
 [Add Picture]
 
-Kaho is a founding member of SwipeCar and currently serves on the Board of Ethics, where he aims to ensure SwipeCars growth into a transparent and dependable service. Kaho is dedicated to exploring the flourishing relationship between technology and people and has been committed to SwipeCar’s growth since its establishment.
+Kaho is a founding member of SwipeCar and currently serves on the Board of Ethics, where he aims to ensure SwipeCar's growth into a transparent and dependable service. Kaho is dedicated to exploring the flourishing relationship between technology and people and has been committed to SwipeCar’s growth since its establishment.
 
 Prior to the establishment of SwipeCar, Kaho attended Cal State East Bay and is currently finishing up his second year for his bachelor’s degree in Computer Science there. At East Bay, he is currently learning about the social and ethical dilemmas concerning computing and technology. Kaho also has prior experience at Quickly dealing with customer relations.
 

@@ -61,7 +61,11 @@ Tey Jon is a Software Engineer who has helped enterprise clients build out consu
 
 [Add Picture]
 
-[Add Biography]
+Kaho is a founding member of SwipeCar and currently serves on the Board of Ethics, where he aims to ensure SwipeCars growth into a transparent and dependable service. Kaho is dedicated to exploring the flourishing relationship between technology and people and has been committed to SwipeCar’s growth since its establishment.
+
+Prior to the establishment of SwipeCar, Kaho attended Cal State East Bay and is currently finishing up his second year for his bachelor’s degree in Computer Science there. At East Bay, he is currently learning about the social and ethical dilemmas concerning computing and technology. Kaho also has prior experience at Quickly dealing with customer relations.
+
+In addition to app development, Kaho also holds an interest in emerging consumer electronic as well as the growing esports scene.
 
 ---
 #### Ryan Tavares

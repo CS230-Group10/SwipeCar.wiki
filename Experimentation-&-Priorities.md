@@ -22,8 +22,13 @@
 
 ### Objective: Partner with vehicle manufacturers supported by Smartcar API
 * Key Result: Initiate dialog and submit proposals to Tesla, Ford, GMC and Volkswagen to partner with our app
+> Experimentation: Hire a sales director that will be in charge of manufacturer outreach. Have this person reach out to Tesla, Ford, GMC and Volkswagen partner relations people on LinkedIn to try to get a meeting. If there is no progress using this method, sign up for a CRM tool like Salesforce where our sales director can search in their directory contact information for decision makers for those company.
+
 * Key Result: Reach out to 100 auto repair shops specializing in Tesla, Ford, GMC and Volkswagen to integrate with our app (appointment services)
+> Experimentation: Cold call at least 10 businesses a day to try to introduce the owner or manager to our application and the benefits of being in our platform. Hire a few designers from Fiverr.com and have them create 2-3 visual designs for flyers that we can pass out to businesses containing instructions on self-registering their business in our application.
+
 * Key Result: Build interface to allow users to make car maintenance appointments in the app
+> Experimentation: Create 2-3 designs for car maintenance appointments page and invite 10-20 people to test the application for a user experience study. Gather feedback from each person and iterate through the app to include any improvements suggested by users and removing features that are less desirable.
 
 ### Objective: Increase partnership with mobile car services
 * Key Result: Reach out to 20 mobile car window repair companies

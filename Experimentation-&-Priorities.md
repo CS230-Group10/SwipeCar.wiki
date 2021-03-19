@@ -2,8 +2,13 @@
 
 ### Objective: Gain 1000 users within the first 3 months
 * Key Result: 400 users from Facebook and Instagram marketing
+> Experimentation: Design 2-4 marketing visuals with different messaging and purchase Facebook and Instagram ads that will run for the first month. We then use Facebook and Instagram's built in analytics to determine which ads perform the highest and generate the most clicks. We would then remove the low performing ads to save on costs and focus on the high performing ones.
+
 * Key Result: 300 users from Google Playstore and Apple's Appstore promotions
+> Experimentation: Get a list of the keywords that users will normally search for in Google Playstore or Appstore for specific manufacturer's (which are supported by our app) mobile car app. We then purchase sponsor ads from Playstore and Appstore targeting those list of keywords to get a better chance of having our app show up in the first page each time a user searches for their car manufacturer's own app.
+
 * Key Result: 300 users from Google ads and Search Engine Optimization (SEO)
+> Experimentation: Using Google's keyword planner tool, we create a list of keywords that has high search traffic but less competition and purchase Google ads using those keywords. We will also have a blog section on our site where we will have several posts talking about the advantages of using our apps and company milestones while making sure that certain phrases are being used to improve our SEO. We will also find external sites that will allow us to contribute articles where we can deep link to our site, which will also help improve our SEO.
 
 ### Objective: Increase user base
 * Key Result: Generate 50k views on Youtube ads

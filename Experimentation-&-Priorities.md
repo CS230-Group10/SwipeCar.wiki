@@ -12,8 +12,13 @@
 
 ### Objective: Increase user base
 * Key Result: Generate 50k views on Youtube ads
+> Experimentation: Locate a few marketing professionals on Fiverr.com and have them create 2-3 video marketing ads for the company. Then purchase Youtube ads using those videos and analyze the results after 1 month. We determine the low performing ads that do not generate a lot of clicks and remove them and just focus on the high performing ones so we can optimize cost.
+
 * Key Result: Gain 10000 new Instagram followers
+> Experimentation: Upload content in our Instagram account once a day highlighting the features of our app. After a month, determine which content generated the most likes and engagement and copy that strategy moving forward. Engage with other car manufacturers' (supported by our app) Instagram accounts and see if we can get traffic that way. Try to find influencers in the car technology space that we can approach and provide them with swag in exchange for mentions.
+
 * Key Result: Increase web traffic by 30%
+> Experimentation: Post content in our LinkedIn page once a day and provide updates to our company making sure that we mention our website each time. As part of our SEO optimization strategy, we continue to find external websites where we can contribute articles linking to our site. We then use website analytics from our site to determine which external sites get the least referral and work to improve on it to generate more traffic.
 
 ### Objective: Partner with vehicle manufacturers supported by Smartcar API
 * Key Result: Initiate dialog and submit proposals to Tesla, Ford, GMC and Volkswagen to partner with our app

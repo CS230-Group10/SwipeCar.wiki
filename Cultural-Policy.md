@@ -25,6 +25,14 @@ Positive energy in the office is what we need. Happy people are more efficient a
 ***
 
 #### Give an understanding of the desired company culture by answering: What do you love? What do you fear?
-We believe in a respectable community that will allow people to feel their best and perform with high productivity. Without people to support an idea, nothing will happen. That is why as SmartCar, we strive to lead by example. We want to build a community that can help each other grow together. 
+We believe in a respectable community that will allow people to feel their best and perform with high productivity. Without people to support an idea, nothing will happen. That is why as SmartCar, we strive to lead by example. We want to build a community that can help each other grow together. It is on our part to ensure that our people can enjoy coming to our office every day. Some things we love to do are:
+
+* Company sports and leisure activities.
+* Continuous education, learning opportunities and development programs.
+* Promotion of healthy food in the canteen.
+* Attractive workplace design.
+* Company outings.
+* Spa services.
+* Home Office regulations.
 
 ### C. Summary

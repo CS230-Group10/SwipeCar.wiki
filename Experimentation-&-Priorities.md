@@ -32,12 +32,18 @@
 
 ### Objective: Increase partnership with mobile car services
 * Key Result: Reach out to 20 mobile car window repair companies
+> Experimentation: 
 * Key Result: Reach out to 10 mobile waterless carwash companies
+> Experimentation: 
 * Key Result: Build interface to allow integration with mobile car services
+> Experimentation: 
 
 ### Objective: Be an eco-friendly leader in the Smartcar industry
 * Key Result: Build interface to calculate and display driver's carbon footprint in the app based on vehicle data
+> Experimentation: 
 * Key Result: Participate and sponsor 3 Earthday cleanup events
+> Experimentation: 
 * Key Result: Build interface to generate tree-planting credits each time a feature of an app is used
+> Experimentation: 
 
 # B. Priorities

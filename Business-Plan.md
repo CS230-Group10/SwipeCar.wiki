@@ -94,7 +94,7 @@ As a Software Engineer graduated from California State University of East Bay. I
 ---
 #### Kaho Moon
 
-![Kaho Moon](https://i.imgur.com/xWDOebH.jpg =250x)
+<img src="https://i.imgur.com/xWDOebH.jpg" width="200"/>
 
 Kaho is a founding member of SwipeCar and currently serves on the Board of Ethics, where he aims to ensure SwipeCar's growth into a transparent and dependable service. Kaho is dedicated to exploring the flourishing relationship between technology and people and has been committed to SwipeCar’s growth since its establishment.
 

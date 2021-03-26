@@ -32,18 +32,18 @@
 
 ### Objective: Increase partnership with mobile car services
 * Key Result: Reach out to 20 mobile car window repair companies
-> Experimentation: 
+> Experimentation: Cold call/email car window repair companies every week that offer mobile services and introduce them to the app and the potential benefits for them. Start out within the SF bay area and refine sales pitch then gradually expand outside the region.
 * Key Result: Reach out to 10 mobile waterless carwash companies
-> Experimentation: 
+> Experimentation: Cold call/email and setup appointments with mobile waterless carwash companies within the SF bay area (at least 2 per week). Introduce them to the app and show them the benefits and how it can add value to their business.
 * Key Result: Build interface to allow integration with mobile car services
-> Experimentation: 
+> Experimentation: Hire a UX designer on Fiverr.com to design an integration form that merchants can fill out. Setup a dedicated database to store the information ensuring that data is protected.
 
 ### Objective: Be an eco-friendly leader in the Smartcar industry
 * Key Result: Build interface to calculate and display driver's carbon footprint in the app based on vehicle data
-> Experimentation: 
+> Experimentation: Hire a UX designer on Fiverr.com (can be the same designer for the merchant integration form) and come up with a few designs for carbon footprint page. Perform a user experience study to choose the best design.
 * Key Result: Participate and sponsor 3 Earthday cleanup events
-> Experimentation: 
+> Experimentation: Search for Earthday events in the SF bay area and reach out to the organizers. Attend and participate a few and then offer to sponsor the next event depending on the experience.
 * Key Result: Build interface to generate tree-planting credits each time a feature of an app is used
-> Experimentation: 
+> Experimentation: Hire a UX designer to build out several designs for a tree-planting widget that will be displayed in our application. Perform user experience testing to choose which design works best.
 
 # B. Priorities

@@ -89,7 +89,7 @@ As a cofounder of SwipeCar, he looks to use his industry knowledge in assisting 
 
 ![Kalvin Li](https://avatars.githubusercontent.com/u/64447762?s=281&u=00a56f5568c61ddbb656d353d2904f2c1f93b6de&v=4)
 
-As a Software Engineer graduated from California State University of East Bay. In his early career, he worked in several projects to grow his knowledge and used that experience for the cofounding of SwipeCar. In his college years, Kalvin worked a lot with people and customer services. This would contribute to his professionalism as he leads the department relating to consumer experience. 
+Kalvin's journey as a Software Engineer began when he graduated from California State University of East Bay. When he started learning how to code, he worked in dozens of projects to expand his knowledge and used that experience for the cofounding of SwipeCar. In his college years, Kalvin worked several different jobs to pay off his school bills and to experience different things. This led Kalvin to develop a better set of skills that he now utilizes to manage customer and business relations. 
 
 ---
 #### Kaho Moon

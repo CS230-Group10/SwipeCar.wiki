@@ -47,3 +47,9 @@
 > Experimentation: Hire a UX designer to build out several designs for a tree-planting widget that will be displayed in our application. Perform user experience testing to choose which design works best.
 
 # B. Priorities
+
+High Priorities
+
+Medium Priorities
+
+Low Priorities

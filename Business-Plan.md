@@ -107,7 +107,9 @@ In addition to app development, Kaho also holds an interest in emerging consumer
 
 ![Ryan Tavares](https://avatars.githubusercontent.com/u/60875156?s=281&u=1f618a957fe63b239b4ee5a4eb83ed84aac2959a&v=4)
 
-[Add Biography]
+Ryan's experience being at the helm of various group projects throughout his school life combined with his passion for software development gave him the foundation needed to become a cofounder of SwipeCar. If he's not studying to complete his Computer Science degree, he is probably making personal programming projects to build more experience as a software engineer. This experience with development is a major contributor to his ability to understand the purpose and goals of SwipeCar, and his experience taking the lead of various group projects throughout school as well as his time as a former tutor make him a capable guiding force for the development of SwipeCar as both a product and as a company.
+
+He wanted to help bring the idea of SwipeCar to life because of its forward-thinking features and his fellow founders' dedication towards keeping the company ethically oriented both within the company in terms of internal policy and outside of the company in terms of making a product that respects its users as well as the environment.
 
 ---
 ## `E. Strategy`

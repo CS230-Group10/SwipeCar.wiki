@@ -38,3 +38,11 @@ We believe in a respectable community that will allow people to feel their best 
 # C. Summary
 
 ***
+
+#### SmartCar has an organizational culture for development. The company emphasizes the importance of team building and open opportunities for all, as a way of promoting growth. The following characteristics define SmartCar's corporate culture:
+
+1. Company-family rapport
+2. Dedication and passion
+3. Leading by example
+4. Green energy
+5. Innovation

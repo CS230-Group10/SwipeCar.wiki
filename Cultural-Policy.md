@@ -35,4 +35,6 @@ We believe in a respectable community that will allow people to feel their best 
 * Spa services.
 * Home Office regulations.
 
-### C. Summary
+# C. Summary
+
+***

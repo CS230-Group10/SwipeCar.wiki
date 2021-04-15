@@ -42,7 +42,7 @@
 * Key Result: Build interface to calculate and display driver's carbon footprint in the app based on vehicle data
 > Experimentation: Hire a UX designer on Fiverr.com (can be the same designer for the merchant integration form) and come up with a few designs for carbon footprint page. Perform a user experience study to choose the best design.
 * Key Result: Participate and sponsor 3 Earthday cleanup events
-> Experimentation: Search for Earthday events in the SF bay area and reach out to the organizers. Attend and participate a few and then offer to sponsor the next event depending on the experience.
+> Experimentation: Search for Earth day events in the SF bay area and reach out to the organizers. Attend and participate a few and then offer to sponsor the next event depending on the experience.
 * Key Result: Build interface to generate tree-planting credits each time a feature of an app is used
 > Experimentation: Hire a UX designer to build out several designs for a tree-planting widget that will be displayed in our application. Perform user experience testing to choose which design works best.
 
@@ -71,3 +71,9 @@ The next level of priority is to add more features to our application that will 
 - Experiment: Build interface to allow integration with mobile car services (part of Objective 4)
 
 Low Priorities
+
+These are experiments that will provide our app with bonus points with users and partners alike but that, we feel, are not as important to the success as the priorities above. Therefore, the last set of priorities are as follows:
+
+Experiment: Build interface to calculate and display driver's carbon footprint in the app based on vehicle data
+Experiment: Participate and sponsor 3 Earth day cleanup events
+Experiment: Build interface to generate tree-planting credits each time a feature of an app is used

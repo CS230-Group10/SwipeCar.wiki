@@ -9,7 +9,7 @@ We want our team members to feel their best. We show up for each other, act with
 We guarantee that your personal information with us will not be intended for other use. Everything you decide to do with us, we will keep it private. No strings attached.
 
 #### Reduce Carbon Footprint
-The direction we want to head towards is to reduce as much carbon footprint possible and we want to make it easy for you. We highly recommended electric vehicles and we can bring the best options for you and your vehicle.
+The direction we want to head towards is to reduce as much carbon footprint possible and we want to make it easy for you. We highly recommend electric vehicles and we can bring the best options for you and your vehicle.
 
 #### Responsible Partnerships
 We want to lead by example and work with other outstanding businesses. We take pride in our company and conduct business with other reputable sources.

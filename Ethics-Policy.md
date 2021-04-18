@@ -1,4 +1,4 @@
-##### SwipeCar’s Ethics Policy clearly lays out that foundation for the ideals that the service will be built around. SwipeCar is committed to providing a safe, responsible, and healthy environment to its customer and employees. Employees who are unsure of company conduct should contact the Board of Ethics to report any suspected non-compliance.
+##### SwipeCar’s Ethics Policy clearly lays out that foundation for the ideals that the service will be built around. SwipeCar is committed to providing a safe, responsible, and healthy environment to its customer and employees. Employees who are unsure of company conduct should contact the Board of Ethics to clarify any issues or report any suspected non-compliance.
 
 ## `A. Core Items`
 ### Be responsible

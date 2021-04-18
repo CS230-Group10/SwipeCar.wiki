@@ -11,7 +11,7 @@ Our use and collection of your information will always be transparent. You will 
 Our mission to help you goes beyond your everyday endeavors. We aim to help make it easy for everyone to join the fight towards a carbon neutral (“making no net release of carbon dioxide to the atmosphere” – from Oxford Languages) future by reducing their carbon footprint. As we grow SwipeCar, our goal is to implement features that not only enhances your ability to understand your own carbon footprint, but also implement features to help you understand your greater impact on the environment.
 
 ### Integrity
-All SwipeCar employees should make decisions that promote the virtues of SwipeCar, its shareholders, and its customers. We are expected to avoid any affairs that may hinder SwipeCar’s quality of service in any way.
+All SwipeCar employees should make decisions that promote the virtues of SwipeCar, its shareholders, and its customers. Employees are expected to avoid any affairs that may hinder SwipeCar’s quality of service in any way.
 
 ## `B. Board`
 ### Elon Musk

@@ -119,3 +119,5 @@ He wanted to help bring the idea of SwipeCar to life because of its forward-thin
 **Explain how we will differentiate ourselves from similar companies. Share a case study for such a company here.**
 
 ## `F. Slogan`
+
+### Keep in touch with your car.

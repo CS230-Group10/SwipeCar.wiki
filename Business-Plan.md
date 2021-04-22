@@ -5,11 +5,11 @@
 
 ### Goals
 
-(make into paragraph?)
-
-- Give drivers more power over their vehicles as technological complexity increases. (simplification angle?)
+- Give drivers the most out of what their smart car can do.
 
 - Utilize user data to improve on the smart car experience.
+
+- Create substantial and long-lasting relationships with vehicle and motor manufacturers.
 
 - Encourage and support transition to energy efficient and climate friendly vehicles.
 

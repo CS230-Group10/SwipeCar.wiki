@@ -23,12 +23,10 @@ To provide a central hub for smart car users to make the most out of the technol
 
 ### Values
 
-(expand on these)
-
 - User empowerment
 - User consent and responsible data usage
 - Climate consciousness
-- Partnerships (expand)
+- Substantial and Long-Lasting Partnerships with motor companies
 
 ### Mission
 
@@ -114,10 +112,10 @@ He wanted to help bring the idea of SwipeCar to life because of its forward-thin
 ---
 ## `E. Strategy`
 
-- Key Milestone/Checkpoints described by OKRs (figure out what our OKRs will be)
+**short, general introduction to our company milestones**
 
-- How to measure success metrics on our OKRs
+**More detailed Step-by-Step overview through our OKR milestones. Describe how to measure success for each.**
 
-- How to differentiate from other companies in the field?
+**Explain how we will differentiate ourselves from similar companies. Share a case study for such a company here.**
 
 ## `F. Slogan`

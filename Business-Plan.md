@@ -7,7 +7,7 @@
 
 - Give drivers the most out of what their smart car can do.
 
-- Utilize user data to improve on the smart car experience.
+- Utilize user data to personalize the experience between them and their smart car.
 
 - Create substantial and long-lasting relationships with vehicle and motor manufacturers.
 

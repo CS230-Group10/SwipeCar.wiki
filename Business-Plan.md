@@ -112,11 +112,25 @@ He wanted to help bring the idea of SwipeCar to life because of its forward-thin
 ---
 ## `E. Strategy`
 
-**short, general introduction to our company milestones**
+Over the next three years, we will have three major points of focus that we consider integral to the success of the company:
 
-**More detailed Step-by-Step overview through our OKR milestones. Describe how to measure success for each.**
+1. **Increase Mobile App Userbase** 
 
-**Explain how we will differentiate ourselves from similar companies. Share a case study for such a company here.**
+It's our top priority to build a large userbase because it will allow us to generate revenue and increase our value in the eyes of our partners. In our first three months, we intend to obtain an initial userbase through Google ads, Playstore and Appstore ads, and an analytically focused social media campaign on Facebook and Instagram. Afterwards, we will continue to increase that userbase with a continuous social media push, YouTube ads, and through other internet avenues such as by contributing articles to external websites that link to our website.
+
+2. **Make Valuable Partnerships**
+
+Partnering with vehicle manufacturers and vehicle maintenance companies will be a key aspect in our ability to provide additional value prospects to our users via exclusive deals and information on services relevant to their vehicle. To create these relationships, we need to initiate a dialog with various car manufacturers, establish a connection with 100 auto repair shops, 20 car window repair companies, and 10 carwash companies. These partnerships will provide us a strong basis for our integrated car maintenance and service features such as being able to make appointments with our partners through the app.
+
+3. **Encourage Climate-friendliness**
+
+Our company is all about keeping the average person in touch with the technology around them as the future continues to become the present, and therefore we believe that taking care of our future is inherent to our longevity both as a company and as human beings. To do our part, we intend to integrate climate-conscious features into our app, such as the ability for the user to view their carbon footprint with data collected from their vehicle. Furthermore, we plan to participate and sponsor in multiple Earth Day cleanup events.
+
+#### The Competition
+
+[Use VW/Audi Case Study]
+
+There are other companies with apps that use car data to provide relevant services and information, but we feel that not many value the flexibility and freedom of the user experience as we do. Apps similar to SwipeCar are often made by the car manufacturer itself, but in turn no car by another manufacturer can use the app. There is a number of apps that don't have first-party exclusivity, but many are limited in the scope of services they provide by focusing on only one aspect of the driver's needs like car maintenance. SwipeCar is an environmentally conscious app that's meant to be the central hub that keeps the driver in touch with their car.
 
 ## `F. Slogan`
 

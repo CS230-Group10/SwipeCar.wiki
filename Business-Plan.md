@@ -128,9 +128,9 @@ Our company is all about keeping the average person in touch with the technology
 
 #### The Competition
 
-[Use VW/Audi Case Study]
+For our app to succeed, we need to at least meet the standard of quality that first-party car manufacturers offer directly to their customers. To meet this standard, we analyzed the car service apps of top car manufacturers. For example, [this is a case study](https://www.natashakellman.com/audi-ux-case-study) that we examined on the UX development of the myAudi mobile app. A major takeaway for us is how important it is to conduct in-depth user research in order to design features that prioritize the needs for potential and current users. As the development of SwipeCar continues, we want to development ways of conducting user research that keep the wants and needs of the user a top priority.
 
-There are other companies with apps that use car data to provide relevant services and information, but we feel that not many value the flexibility and freedom of the user experience as we do. Apps similar to SwipeCar are often made by the car manufacturer itself, but in turn no car by another manufacturer can use the app. There is a number of apps that don't have first-party exclusivity, but many are limited in the scope of services they provide by focusing on only one aspect of the driver's needs like car maintenance. SwipeCar is an environmentally conscious app that's meant to be the central hub that keeps the driver in touch with their car.
+There are other companies with apps that use car data to provide relevant services and information, but we feel that not many value the flexibility and freedom of the user experience as we do. Apps made by the car manufacturer can be of good quality, but aren't compatible with cars from other manufacturers. There is a number of third-party apps out there, but many are limited in the scope of services they provide by focusing on only one aspect of the driver's needs like car maintenance. SwipeCar differentiates itself by being an environmentally conscious app with a focus on being the central hub that keeps the driver in touch with their car.
 
 ## `F. Slogan`
 

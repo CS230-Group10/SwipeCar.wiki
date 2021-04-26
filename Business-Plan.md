@@ -116,13 +116,13 @@ He wanted to help bring the idea of SwipeCar to life because of its forward-thin
 
 Over the next three years, we will have three major points of focus that we consider integral to the success of the company:
 
-1. **Increase Mobile App Userbase** 
+1. **Expand Userbase** 
 
-It's our top priority to build a large userbase because it will allow us to generate revenue and increase our value in the eyes of our partners. In our first three months, we intend to obtain an initial userbase through Google ads, Playstore and Appstore ads, and an analytically focused social media campaign on Facebook and Instagram. Afterwards, we will continue to increase that userbase with a continuous social media push, YouTube ads, and through other internet avenues such as by contributing articles to external websites that link to our website.
+It's our top priority to build a large userbase because it will increase our value in the eyes of our partners and thus allow us to improve and expand our services. In our first three months, we aim to obtain an initial userbase of 1000 through Google ads, Playstore and Appstore ads, and an analytically focused social media campaign on Facebook and Instagram. Afterwards, we will increase that userbase with a continuous social media push, YouTube ads, and other avenues such as by contributing articles to external websites that link to our website. Engagement with our marketing campaign will allow us to measure our success in this area.
 
 2. **Make Valuable Partnerships**
 
-Partnering with vehicle manufacturers and vehicle maintenance companies will be a key aspect in our ability to provide additional value prospects to our users via exclusive deals and information on services relevant to their vehicle. To create these relationships, we need to initiate a dialog with various car manufacturers, establish a connection with 100 auto repair shops, 20 car window repair companies, and 10 carwash companies. These partnerships will provide us a strong basis for our integrated car maintenance and service features such as being able to make appointments with our partners through the app.
+Partnering with vehicle manufacturers and vehicle maintenance companies will be a key aspect in our ability to provide additional value to our users via exclusive deals and information on services relevant to their vehicle. Our metrics for success in this area are to initiate a dialog with various car manufacturers, establish a connection with 100 auto repair shops, 20 car window repair companies, and 10 carwash companies. These partnerships will provide us a strong basis for our integrated car maintenance and service features such as being able to make appointments with our partners through the app.
 
 3. **Encourage Climate-friendliness**
 
@@ -130,9 +130,9 @@ Our company is all about keeping the average person in touch with the technology
 
 #### The Competition
 
-For our app to succeed, we need to at least meet the standard of quality that first-party car manufacturers offer directly to their customers. To meet this standard, we analyzed the car service apps of top car manufacturers. For example, [this is a case study](https://www.natashakellman.com/audi-ux-case-study) that we examined on the UX development of the myAudi mobile app. A major takeaway for us is how important it is to conduct in-depth user research in order to design features that prioritize the needs for potential and current users. As the development of SwipeCar continues, we want to development ways of conducting user research that keep the wants and needs of the user a top priority.
+For the SwipeCar app to succeed, we need to meet the standard of quality that first-party car manufacturers offer directly to their customers. To do so, we analyzed the car service apps of top car manufacturers. For example, [this is a case study](https://www.natashakellman.com/audi-ux-case-study) that we examined on the UX development of the myAudi mobile app. We can learn from how the designer places her focus on the conducting of user research to prioritize features that users desire the most.
 
-There are other companies with apps that use car data to provide relevant services and information, but we feel that not many value the flexibility and freedom of the user experience as we do. Apps made by the car manufacturer can be of good quality, but aren't compatible with cars from other manufacturers. There is a number of third-party apps out there, but many are limited in the scope of services they provide by focusing on only one aspect of the driver's needs like car maintenance. SwipeCar differentiates itself by being an environmentally conscious app with a focus on being the central hub that keeps the driver in touch with their car.
+SwipeCar stands out by focusing entirely on the flexibility and freedom of the user experience. First-party apps can be of good quality, but aren't compatible with cars from other manufacturers, and many third-party apps focus exclusively on one aspect of the car, such as maintenance. SwipeCar differentiates itself by being an environmentally conscious app with a focus on being the central hub that keeps the driver in touch with their car.
 
 ## `F. Slogan`
 

@@ -41,34 +41,36 @@ Enable modern car owners to keep up to date and in control of the continuously a
 
 ### Venture capital funding
 
-- Fontinalis
+Additional funding may be necessary in the early stages as we grow our userbase and expand business opportunities. Here are some compatible funds:
 
-"Fontinalis invests in startups that enable efficient movement, of all forms."
+- [Fontinalis](https://fontinalis.com/strategy/)
 
-- Samsung Automotive Innovation Fund
+  - "Fontinalis invests in startups that enable efficient movement, of all forms."
 
-"The Samsung Automotive Innovation Fund will focus on connected car and autonomous technologies, including smart sensors, machine vision, artificial intelligence, high-performance computing, connectivity solutions, automotive-grade safety solutions, security, and privacy."
+- [Samsung Automotive Innovation Fund](https://news.samsung.com/us/samsung-expands-autonomous-driving-technology/)
+
+  - "The Samsung Automotive Innovation Fund will focus on connected car and autonomous technologies, including smart sensors, machine vision, artificial intelligence, high-performance computing, connectivity solutions, automotive-grade safety solutions, security, and privacy."
 
 ### Partner with vehicle maintenance shops
 
-We will create relationships with maintenance shops like PepBoys and AutoZone by partnering with them to direct our users to their services in exchange for their cooperation with our app. We will also seek to partner with local shops that hold up to our quality standards. These partnerships will strengthen our reputation and connectivity with the various car manufacturers that our users buy from.
+We want to create relationships with maintenance shops like PepBoys and AutoZone by partnering with them to direct our users to their services in exchange for the ability to let our users make service appointments with them through our app as well as view information on relevant products and services. We will also seek to partner with local shops that hold up to our quality standards. These partnerships will strengthen our reputation and connectivity with the various car manufacturers that our users buy from.
 
 ### Promotional Deals with Fuel/Charger Companies
 
 - Charging companies:
-- - ChargePoint
-- - ABB
-- - EVgo
+  - ChargePoint
+  - ABB
+  - EVgo
 
 - Fuel companies entering the charging industry:
-- - BP
-- - Shell
+  - BP
+  - Shell
 
 As electric vehicles continue to assert their presence on the road, we can support the transition from fossil fuels to electric charging by providing traditional fuel companies a platform to push their charging solutions.
 
 - Car manufacturers interested in growing the charging industry:
-- - Hyundai
-- - Tesla
+  - Hyundai
+  - Tesla
 
 Further supporting the transition to electric vehicles by teaming up with manufacturers that traditionally produce fossil fuel powered vehicles.
 

@@ -38,7 +38,7 @@ Enable modern car owners to keep up to date and in control of the continuously a
 ### Key Questions:
 - How can the technology of modern vehicles be utilized to create features that users of our app consider invaluable?
 - In what ways can we ethically use the registered vehicle's data to increase our value as a service?
-- How can we promote climate health and energy efficiency without turning away users that cars which run on fossil fuels?
+- How can we promote climate health and energy efficiency without turning away users that have cars which run on fossil fuels?
 
 ## `C. External Opportunities`
 

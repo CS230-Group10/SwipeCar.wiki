@@ -29,7 +29,7 @@ With the increasingly advanced technology in modern "smart" cars, four students 
 
 - Climate consciousness
 
-- Substantial and Long-Lasting Partnerships with motor companies
+- Substantial and long-lasting business relationships
 
 ### Mission
 

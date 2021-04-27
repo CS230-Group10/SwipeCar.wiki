@@ -1,1 +1,8 @@
-<div style="text-align: center"><h1>SwipeCar</h1></div>
+# SwipeCar
+
+## Members
+Kaho Moon
+Kalvin Li
+Ryan Tavares
+Tey Jon Sornet
+

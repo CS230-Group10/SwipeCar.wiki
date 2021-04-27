@@ -1,4 +1,5 @@
 # SwipeCar
+Keep in touch with your car.
 
 ## Members
 * Kaho Moon
